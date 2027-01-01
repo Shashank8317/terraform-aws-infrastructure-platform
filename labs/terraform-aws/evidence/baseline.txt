@@ -1,0 +1,15 @@
+Before Phase 2.1 changes · Trivy 0.77.0 · 13 findings
+
+HIGH  AWS-0039  modules/eks/main.tf  Cluster does not have secret encryption enabled.
+HIGH  AWS-0132  modules/s3/main.tf  Bucket does not encrypt data with a customer managed key.
+MEDIUM  AWS-0038  modules/eks/main.tf  Control plane controller manager logging is not enabled.
+MEDIUM  AWS-0038  modules/eks/main.tf  Control plane scheduler logging is not enabled.
+MEDIUM  AWS-0176  modules/rds/main.tf  Instance does not have IAM Authentication enabled
+MEDIUM  AWS-0178  modules/vpc/main.tf  VPC does not have VPC Flow Logs enabled.
+LOW  AWS-0133  modules/rds/main.tf  Instance does not have performance insights enabled.
+LOW  AWS-0089  modules/s3/main.tf  Bucket has logging disabled
+LOW  AWS-0099  modules/vpc/access.tf  Security group explicitly uses the default description.
+LOW  AWS-0099  modules/vpc/access.tf  Security group explicitly uses the default description.
+LOW  AWS-0124  modules/vpc/access.tf  Security group rule does not have a description.
+LOW  AWS-0124  modules/vpc/access.tf  Security group rule does not have a description.
+LOW  AWS-0124  modules/vpc/access.tf  Security group rule does not have a description.

@@ -1,0 +1,17 @@
+{
+  "passed": 27,
+  "valid": 17,
+  "rejected": 10,
+  "resources": 33,
+  "modules": {
+    "ec2": 1,
+    "eks": 1,
+    "iam": 5,
+    "rds": 2,
+    "s3": 6,
+    "vpc": 18
+  },
+  "trivyChecks": 94,
+  "findings": 0,
+  "mutations": 11
+}

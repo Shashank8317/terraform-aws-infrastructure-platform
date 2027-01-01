@@ -1,0 +1,20 @@
+Trivy 0.77.0 · Terraform · 94 passed, 0 findings
+
+Disposable negative controls
+modules/ec2/main.tf  AWS-0028
+modules/eks/main.tf  AWS-0040
+modules/eks/main.tf  AWS-0041
+modules/iam/main.tf  AWS-0345
+modules/rds/main.tf  AWS-0180
+modules/s3/main.tf  AWS-0086
+Rejected by Terraform: artifact_transport_and_recovery
+Rejected by Terraform: database_boundary
+Rejected by Terraform: database_recovery
+Rejected by Terraform: isolated_route_tables
+Rejected by Terraform: private_artifact_path
+Rejected by Terraform: private_compute
+Rejected by Terraform: private_control_plane
+Rejected by Terraform: private_dns
+Rejected by Terraform: private_versioned_artifacts
+Rejected by Terraform: release_gateway_identity
+Rejected by Terraform: separate_trust_and_release_read_access

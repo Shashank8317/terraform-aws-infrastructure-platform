@@ -1,0 +1,23 @@
+name: Terraform mock checks
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mock-plans:
+    if: github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: labs/terraform-aws
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Download and verify the pinned tool archives
+        run: ./scripts/bootstrap.sh
+      - name: Check schema, Trivy findings, mock plans, regressions and docs
+        run: ./scripts/check.sh
